@@ -1,0 +1,22 @@
+STATIONERY SHOP – BUSINESS KNOWLEDGE BASE
+
+1. A notebook costs Rs 50.
+2. A pen costs Rs 10.
+3. A pencil costs Rs 5.
+4. The shop opens at 9 AM.
+5. The shop closes at 8 PM.
+6. The shop remains closed on Sundays.
+7. Customers can place bulk orders.
+8. Orders require a customer name.
+9. The minimum order quantity is one.
+10. Payments are accepted through cash and UPI.
+11. Damaged products can be returned within 7 days.
+12. Used products cannot be returned.
+13. Bulk discounts require owner approval.
+14. Home delivery is not currently available.
+15. Customers can collect orders from the shop.
+16. Product availability must be checked before confirming orders.
+17. Orders are recorded in Google Sheets.
+18. Customers should contact the owner for unlisted products.
+19. Prices are subject to change.
+20. Customers must confirm their order before it is saved.
