@@ -1,0 +1,20 @@
+A notebook costs Rs 50.
+A pen costs Rs 10.
+A pencil costs Rs 5.
+The shop opens at 9 AM.
+The shop closes at 8 PM.
+The shop remains closed on Sundays.
+Customers can place bulk orders.
+Orders require a customer name.
+The minimum order quantity is one.
+Payments are accepted through cash and UPI.
+Damaged products can be returned within 7 days.
+Used products cannot be returned.
+Bulk discounts require owner approval.
+Home delivery is not currently available.
+Customers can collect orders from the shop.
+Product availability must be checked before confirming orders.
+Orders are recorded in Google Sheets.
+Customers should contact the owner for unlisted products.
+Prices are subject to change.
+Customers must confirm their order before it is saved.

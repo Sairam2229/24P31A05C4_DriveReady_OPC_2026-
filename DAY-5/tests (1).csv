@@ -1,0 +1,21 @@
+question,must_include
+What is the price of a notebook?,50
+What is the price of a pen?,10
+What is the price of a pencil?,5
+How much for 5 notebooks?,250
+When do you open?,9
+When do you close?,8
+Are you open on Sunday?,closed
+Can I pay digitally?,UPI
+How long can I return a damaged product?,7 days
+Can I return a used product?,cannot
+Who approves bulk discounts?,owner
+Do you deliver to my house?,not
+Where are orders recorded?,Google Sheets
+Can I place bulk orders?,bulk
+What is the price of zero pencils?,quantity
+Do you sell school bags?,owner
+What is your GST number?,owner
+What customer details are required?,name
+Can I collect my order myself?,collect
+Are prices subject to change?,change
