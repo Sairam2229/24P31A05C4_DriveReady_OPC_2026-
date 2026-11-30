@@ -1,0 +1,21 @@
+message,expected_intent
+Do you deliver to my area?,faq
+What is the price of 2 plum cakes?,faq
+"I'm Ravi, book 2 eggless plum cakes for 24 Dec.",order
+Good morning!,other
+Is the plum cake nut-free?,faq
+I want to order 3 cupcakes for tomorrow.,order
+What are your opening hours?,faq
+Can I get a bulk discount for 50 cupcakes?,faq
+Please reserve one chocolate cake for Anjali on Friday.,order
+"Hello, how are you?",other
+Can I pay using UPI?,faq
+My name is Sravani and I need 6 cupcakes on 5 December.,order
+Do you offer home delivery?,faq
+I want to know if you can make 2 cakes by tomorrow.,order
+Thanks!,other
+Is the shop closed on Sunday?,faq
+"Book a cake for me, please.",order
+Do you have eggless cakes?,faq
+"Hi, I need 1 plum cake for today.",order
+Tell me about your return policy.,faq
